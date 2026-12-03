@@ -28,6 +28,7 @@
 #ifndef TRANSPORT_TRANSPORT_H
 #define TRANSPORT_TRANSPORT_H
 
+#include <cassert>
 #include "Thermodynamics.h"
 #include "CollisionDB.h"
 #include "ElectronSubSystem.h"

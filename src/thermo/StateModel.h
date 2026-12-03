@@ -28,6 +28,7 @@
 #ifndef THERMO_STATE_MODEL_H
 #define THERMO_STATE_MODEL_H
 
+#include <cassert>
 
 #include "Kinetics.h"
 #include "TransferModel.h"
